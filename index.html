@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote &amp; Invoice Studio — Offline HTML Tool for Solo Providers</title>
+  <meta name="description" content="Create professional quotes and invoices offline in your desktop browser. Multi-region presets, custom country mode, clean PDF export, and no subscription fees.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quote &amp; Invoice Studio — Offline Quote and Invoice Tool">
+  <meta property="og:description" content="A single-file offline HTML workspace for solo service providers worldwide. Built-in presets for 10 regions plus Custom country mode. One-time purchase (US$19) with zero monthly fees.">
+  <!-- POST-DEPLOYMENT MANDATORY: After deploying to Cloudflare Pages, replace assets/og-preview.png below with the full HTTPS URL (for example, https://<your-domain>.pages.dev/assets/og-preview.png). -->
+  <meta property="og:image" content="assets/og-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quote &amp; Invoice Studio — Offline Quote and Invoice Tool">
+  <meta name="twitter:description" content="Generate clean A4 and Letter PDF quotes and invoices locally in your desktop browser without subscriptions or cloud accounts.">
+  <meta name="twitter:image" content="assets/og-preview.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Quote & Invoice Studio",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows, macOS, ChromeOS",
+        "description": "A single-file offline HTML quote and invoice tool designed for solo service providers and freelancers worldwide. Includes 10 regional presets, Custom country mode, extensible multi-language support, local browser storage, JSON backup and restore, and clean A4 or Letter PDF export.",
+        "offers": {
+          "@type": "Offer",
+          "price": "19",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Quote & Invoice Studio require an internet connection or account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Quote & Invoice Studio runs entirely as a single local HTML file in your desktop web browser. No account registration, software installation, or internet connection is required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is my business and client data stored?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All business and client data is stored locally in your browser. No information is uploaded or transmitted to any external server. You can export and restore JSON backup files at any time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which countries and tax systems are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool includes built-in presets for Global, Australia, New Zealand, United Kingdom, Canada, United States, Europe, Singapore, Japan, and Taiwan, as well as a Custom country mode where you can specify any currency, tax label, tax rate, business ID label, date format, and paper size."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the tool automatically charge GST, VAT, or sales tax?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Tax collection is disabled by default across all presets and Custom mode. Documents display Quote or Invoice without tax until you explicitly enable tax registration. In the Australia preset, Tax Invoice and 10 percent GST appear only when GST registration is enabled and an ABN is entered. This tool does not provide tax advice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which devices and browsers are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Quote & Invoice Studio is designed primarily for desktop and laptop browsers on Windows, Mac, and Chromebook using Chrome, Edge, Safari, or Firefox. Mobile and tablet devices receive limited support due to built-in file preview restrictions."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="8" y1="13" x2="16" y2="13"></line>
+            <line x1="8" y1="17" x2="13" y2="17"></line>
+          </svg>
+        </span>
+        <span>Quote &amp; Invoice Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#regions">Global Regions</a>
+        <a href="#screenshots">Preview</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://YOUR_GUMROAD_PRODUCT_URL" class="btn btn-primary btn-sm">Purchase on Gumroad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Global Edition · Single-File Offline HTML</span>
+          <h1>Offline Quote and Invoice Tool for Solo Service Providers Worldwide</h1>
+          <p class="hero-lead">
+            Prepare clean A4 and Letter PDF quotes and invoices directly in your desktop browser. Built-in presets for ten regions plus Custom country mode, extensible multi-language support, and local browser storage with one-time pricing and no monthly subscription.
+          </p>
+          <div class="hero-actions">
+            <a href="https://YOUR_GUMROAD_PRODUCT_URL" class="btn btn-primary">Get Quote &amp; Invoice Studio (US$19)</a>
+            <a href="#screenshots" class="btn">View Interface Previews</a>
+          </div>
+          <p class="hero-meta">
+            One-time purchase · Zero installation · 100% offline · Windows, Mac, and Chromebook desktop browsers
+          </p>
+        </div>
+
+        <div class="screenshot-frame">
+          <img src="./assets/preview-desktop-1440.png" alt="Quote & Invoice Studio desktop workspace showing the editor panel on the left and live print-ready invoice preview on the right">
+          <p class="screenshot-caption">Actual desktop interface of Quote &amp; Invoice Studio in Global default mode (tax disabled by default).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for Independent Professionals Who Prefer Simplicity and Privacy</h2>
+          <p>Designed for sole traders, freelancers, cleaners, landscapers, maintenance specialists, tutors, photographers, designers, and consultants worldwide.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card">
+            <h3>100% Offline Single HTML File</h3>
+            <p>Double-click <code>quote-invoice-studio.html</code> in Chrome, Edge, Safari, or Firefox. No software installation, no account login, no cloud dependency, and zero external network requests.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Compliance-First Tax Controls</h3>
+            <p>Tax registration defaults to off across every region and Custom mode so documents display Quote or Invoice without tax until explicitly enabled. In the Australia preset, Tax Invoice and 10% GST activate only when GST registration is checked and an ABN is entered.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Integer-Precision Financial Math</h3>
+            <p>Line totals, percentage or fixed discounts, subtotals, tax amounts, and final totals are calculated in exact minor units to eliminate floating-point rounding discrepancies.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Clean A4 and Letter PDF Export</h3>
+            <p>One-click Save as PDF removes all editing controls and onboarding bars automatically, applying dynamic A4 or Letter page sizing and cross-platform system fonts for international text and currency symbols.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Local Storage with JSON Backup</h3>
+            <p>All business and client data is stored locally in your browser with saved template management. Export Backup (JSON) and Restore Backup allow straightforward offline archiving and device transfer.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Extensible Multi-Language Architecture</h3>
+            <p>Launches in formal plain international English with Traditional Chinese built in, structured around a centralized <code>i18n</code> dictionary ready for future language additions without rebuilding the workspace.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="regions" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Ten Built-In Regional Presets Plus Custom Country Mode</h2>
+          <p>Switching regions automatically configures currency code and symbol, tax label, default tax rate, business registration ID label, date format, payment guidance, and A4 or Letter paper sizing.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="region-table">
+            <thead>
+              <tr>
+                <th>Preset</th>
+                <th>Currency</th>
+                <th>Tax Label / Rate</th>
+                <th>Business ID Label</th>
+                <th>Date Format</th>
+                <th>Paper Size</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Global / Generic (Default)</td><td>USD ($)</td><td>Tax / 0%</td><td>Tax / Business ID</td><td>YYYY-MM-DD</td><td>A4</td></tr>
+              <tr><td>Australia (AU)</td><td>AUD ($)</td><td>GST / 10%</td><td>ABN</td><td>DD/MM/YYYY</td><td>A4</td></tr>
+              <tr><td>New Zealand (NZ)</td><td>NZD ($)</td><td>GST / 15%</td><td>NZBN</td><td>DD/MM/YYYY</td><td>A4</td></tr>
+              <tr><td>United Kingdom (UK)</td><td>GBP (£)</td><td>VAT / 20%</td><td>VAT No.</td><td>DD/MM/YYYY</td><td>A4</td></tr>
+              <tr><td>Canada (CA)</td><td>CAD ($)</td><td>GST/HST / 5%</td><td>BN</td><td>YYYY-MM-DD</td><td>Letter</td></tr>
+              <tr><td>United States (US)</td><td>USD ($)</td><td>Sales Tax / 0%</td><td>EIN / Tax ID</td><td>MM/DD/YYYY</td><td>Letter</td></tr>
+              <tr><td>Europe (EU)</td><td>EUR (€)</td><td>VAT / 21%</td><td>VAT ID</td><td>DD/MM/YYYY</td><td>A4</td></tr>
+              <tr><td>Singapore (SG)</td><td>SGD ($)</td><td>GST / 9%</td><td>UEN</td><td>DD/MM/YYYY</td><td>A4</td></tr>
+              <tr><td>Japan (JP)</td><td>JPY (¥)</td><td>Consumption Tax / 10%</td><td>Invoice Reg. No.</td><td>YYYY-MM-DD</td><td>A4</td></tr>
+              <tr><td>Taiwan (TW)</td><td>TWD (NT$)</td><td>VAT / 營業稅 / 5%</td><td>Tax ID / 統一編號</td><td>YYYY-MM-DD</td><td>A4</td></tr>
+              <tr><td><strong>Custom Country Mode</strong></td><td>User-defined (for example CHF, MYR, HKD)</td><td>User-defined label and decimal rate</td><td>User-defined</td><td>DD/MM/YYYY, MM/DD/YYYY, or YYYY-MM-DD</td><td>A4 or Letter</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Actual Interface Screenshots</h2>
+          <p>Captured directly from the standalone HTML application running offline in a desktop browser.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="screenshot-frame">
+            <img src="./assets/au-tax-invoice-gst.png" alt="Australia preset displaying Tax Invoice and 10 percent GST after entering ABN and enabling GST registration">
+            <p class="screenshot-caption">Australia preset: Tax Invoice formatting and 10% GST activate only when GST registration is enabled and an ABN is entered.</p>
+          </div>
+          <div class="screenshot-frame">
+            <img src="./assets/custom-chf-mode.png" alt="Custom country mode configured for Swiss Franc CHF with 7.7 percent MWST tax and UID business ID label">
+            <p class="screenshot-caption">Custom country mode configured for CHF currency, MWST 7.7% decimal tax rate, UID label, and A4 output.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="notice-callout" role="note" aria-label="Device compatibility notice">
+          <h3>Desktop-First Device Compatibility Notice</h3>
+          <p>Designed primarily for desktop and laptop browsers (Windows, Mac, and Chromebook) using Chrome, Edge, Safari, or Firefox. Mobile and tablet devices (iOS and Android) receive limited support due to built-in file preview restrictions.</p>
+        </div>
+
+        <div style="margin-top: 28px;" class="pricing-card">
+          <div>
+            <span class="eyebrow">One-Time Purchase · No Monthly Fees</span>
+            <h2 style="margin: 0 0 8px; font-size: 24px;">What Is Included in Your Download</h2>
+            <p style="margin: 0; color: var(--text-secondary);">Start preparing quotes and invoices in under five minutes with zero recurring charges.</p>
+            <ul class="pricing-list">
+              <li><code>01-start-here.pdf</code> — Fixed-layout, single-page A4 quick-start guide for Windows and Mac desktop users.</li>
+              <li><code>quote-invoice-studio.html</code> — Complete offline single-file HTML application with sample data and one-click Clear Sample Data.</li>
+              <li><code>start-here.html</code> — Browser-based backup copy of the quick-start guide.</li>
+              <li><code>LICENSE.txt</code> — Formal single-user commercial licence and compliance disclaimers.</li>
+            </ul>
+          </div>
+
+          <div class="price-panel">
+            <p class="price-amount">US$19</p>
+            <p class="price-caption">One-time payment via Gumroad · Single-user commercial licence</p>
+            <a href="https://YOUR_GUMROAD_PRODUCT_URL" class="btn btn-primary" style="width: 100%;">Purchase on Gumroad</a>
+            <p style="margin: 12px 0 0; font-size: 12px; color: var(--text-muted);">Taxes calculated at checkout by Gumroad where applicable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Clear answers regarding offline operation, multi-region tax rules, supported devices, and licensing.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does Quote &amp; Invoice Studio require an internet connection or account?</summary>
+            <p>No. The tool is delivered as a single self-contained HTML file that runs locally in your desktop web browser. No installation, login, or internet connection is required.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where is my business and client data stored?</summary>
+            <p>All business and client data is stored locally in your browser. No information is uploaded or transmitted to any external server. Regular backups are recommended using the built-in Export Backup (JSON) and Restore Backup buttons.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does the tool automatically charge GST, VAT, or sales tax?</summary>
+            <p>No. Tax collection is disabled by default across every preset and Custom mode. Documents display Quote or Invoice without tax until you enable the tax registration setting. In the Australia preset, Tax Invoice and 10% GST appear only when GST registration is enabled and an ABN is entered. This tool does not provide tax advice. Please confirm local tax registration and invoicing rules in your jurisdiction.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which devices and browsers are supported?</summary>
+            <p>Quote &amp; Invoice Studio is designed primarily for desktop and laptop browsers (Windows, Mac, and Chromebook) running Chrome, Edge, Safari, or Firefox. Mobile and tablet devices (iOS and Android) receive limited support due to built-in file preview restrictions.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is the licensing and refund policy?</summary>
+            <p>Your purchase grants a single-user commercial license to prepare quotes and invoices for your own independent business or freelance work. Redistribution or resale of the source file is not permitted. Please review the desktop compatibility notice carefully prior to purchase. If the software is defective or fails to operate as described on a supported desktop browser, contact support for assistance or a resolution in accordance with applicable consumer protection laws. Nothing in these terms excludes, restricts, or modifies statutory consumer guarantees that cannot be excluded by law.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section section-alt">
+      <div class="container">
+        <div class="privacy-box">
+          <h3>Privacy Notice and Compliance Statement</h3>
+          <p><strong>Application Privacy:</strong> Quote &amp; Invoice Studio operates entirely offline inside your local browser. All business and client data is stored locally in your browser. No information is uploaded or transmitted to any external server.</p>
+          <p><strong>Website Privacy:</strong> This static informational page does not collect personal data, run advertising trackers, or set third-party cookies. If you choose to purchase via Gumroad, checkout and payment processing are handled by Gumroad under its privacy policy. If optional contact forms or privacy-respecting analytics are introduced in the future, this notice will be updated prior to activation.</p>
+          <p><strong>Non-Affiliation and Tax Disclaimer:</strong> Quote &amp; Invoice Studio is an independent productivity tool and is not affiliated with or endorsed by any government tax authority. This tool does not provide tax, accounting, or legal advice.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Quote &amp; Invoice Studio — Global Edition</span>
+      <span>Offline Desktop HTML Tool · One-Time Purchase · Privacy-First Local Storage</span>
+    </div>
+  </footer>
+</body>
+</html>
